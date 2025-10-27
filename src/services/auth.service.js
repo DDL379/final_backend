@@ -7,6 +7,7 @@ import { hashString } from "../utils/hash.util.js";
 export const authService = {
   // get User Profile
   async getUser(userId) {
+    console.log(userId);
     const user = await prisma.user.findUnique({
       where: { id: userId },
     });
@@ -62,7 +63,6 @@ export const authService = {
   // register User
   async registerUser(userData) {
     userData.password = await hashString(userData.password);
-
     const user = await prisma.user.create({
       data: userData,
     });

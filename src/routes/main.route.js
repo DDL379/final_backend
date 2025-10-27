@@ -8,7 +8,7 @@ const mainRouter = Router();
 mainRouter.use("/auth", authRouter);
 
 // user & docter
-mainRouter.use("/user", userRouter);
+mainRouter.use("/users", userRouter);
 
 mainRouter.use("/doctors", doctorRouter);
 

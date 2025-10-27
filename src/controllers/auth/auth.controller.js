@@ -3,7 +3,8 @@ import { authService } from "../../services/auth.service.js";
 export const authController = {
   // GET USER
   async getUser(req, res) {
-    const data = await authService.getUser(req.user.userId);
+    console.log(req.user);
+    const data = await authService.getUser(req.user.userid);
     return res.status(200).json({
       status: "sucess",
       ...data,
@@ -11,7 +12,7 @@ export const authController = {
   },
   // GET DOCTOR
   async getDoctor(req, res) {
-    const data = await authService.getDoctor(req.docter.userId);
+    const data = await authService.getDoctor(req.docter.userid);
     return res.status(200).json({
       status: "sucess",
       ...data,
