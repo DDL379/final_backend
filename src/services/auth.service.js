@@ -14,7 +14,7 @@ export const authService = {
     if (!user) throw new createHttpError.NotFound(" User Not Found");
 
     delete user.password;
-    return user;
+    return { user };
   },
   // get Doctor Profile
   async getDoctor(userId) {
@@ -25,7 +25,7 @@ export const authService = {
     if (!doctor) throw new createHttpError.NotFound(" User Not Found");
 
     delete doctor.password;
-    return doctor;
+    return { doctor };
   },
 
   // login User

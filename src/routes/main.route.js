@@ -9,8 +9,7 @@ mainRouter.use("/auth", authRouter);
 
 // user & docter
 mainRouter.use("/user", userRouter);
-mainRouter.use("/user", userRouter);
-mainRouter.use("/doctors", doctorRouter);
+
 mainRouter.use("/doctors", doctorRouter);
 
 // docterNote
